@@ -1,0 +1,10 @@
+{
+  "key": "¡Este es un día maravilloso!",
+  "nested": {
+    "key": "¿Cómo estás?"
+  },
+  "interpolated": "Que tenga un lindo día, {{name}}!",
+  "pluralKey_one": "Este es un buen ejemplo.",
+  "pluralKey_many": "Estos son buenos ejemplos.",
+  "pluralKey_other": "Estos son buenos ejemplos."
+}
