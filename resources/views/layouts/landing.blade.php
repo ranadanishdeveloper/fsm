@@ -887,7 +887,7 @@
                     <div class="col-md-4 wow fadeInUp" data-wow-delay="0.2s">
                         <div class="landing-logo">
                             <img src="{{ asset(Storage::url('upload/logo/light_logo.png')) }}" alt="image"
-                                class="img-fluid" width="100" />
+                                class="img-fluid" width="100"  />
                         </div>
                         <h4 class="my-3 text-white">
                             {{ !empty($Section_10_content_value['Sec10_title']) ? $Section_10_content_value['Sec10_title'] : 'About Smart FSM' }}
