@@ -70,7 +70,7 @@
         <div class="container">
             <a class="navbar-brand landing-logo" href="#">
                 <img src="{{ asset(Storage::url('upload/logo/landing_logo.png')) }}" alt="logo"
-                    class="img-fluid " />
+                    class="img-fluid " width="100" />
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false"
@@ -131,7 +131,7 @@
             <div class="container">
                 <div class="row align-items-center justify-content-between">
                     <div class="col-lg-6 col-xl-6">
-                        <h1 class="mt-sm-3 mb-sm-4 f-w-600 wow fadeInUp" data-wow-delay="0.2s">
+                        <h1 class="mt-sm-3 mb-sm-4 f-w-600 wow fadeInUp" data-wow-delay="0.2s" capitalize>
                             @if (!empty($Section_1_content_value['title']))
                                 {{ $Section_1_content_value['title'] }}
                             @else
@@ -887,7 +887,7 @@
                     <div class="col-md-4 wow fadeInUp" data-wow-delay="0.2s">
                         <div class="landing-logo">
                             <img src="{{ asset(Storage::url('upload/logo/light_logo.png')) }}" alt="image"
-                                class="img-fluid" />
+                                class="img-fluid" width="100" />
                         </div>
                         <h4 class="my-3 text-white">
                             {{ !empty($Section_10_content_value['Sec10_title']) ? $Section_10_content_value['Sec10_title'] : 'About Smart FSM' }}

@@ -72,7 +72,7 @@
             <div class="auth-form">
                 <div class="logo">
                     <a href="{{ route('home') }}"> <img src="{{ asset(Storage::url('upload/logo/')) . '/logo.png' }}"
-                            alt="image" class="img-fluid brand-logo" /></a>
+                            alt="image" class="img-fluid brand-logo" width="200" /></a>
 
                 </div>
                 @yield('content')
